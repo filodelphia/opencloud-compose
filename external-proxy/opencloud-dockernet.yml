@@ -1,0 +1,9 @@
+---
+# only expose the ports when you know what you are doing!
+services:
+  opencloud:
+    networks:
+      - proxy-shared
+
+include:
+  - ./external-proxy/dockernet/docker-network.yml
