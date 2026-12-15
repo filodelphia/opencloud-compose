@@ -1,5 +1,4 @@
 ---
-# only expose the ports when you know what you are doing!
 services:
   opencloud:
     networks:

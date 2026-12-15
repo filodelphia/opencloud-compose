@@ -337,7 +337,7 @@ Based on where the reverse proxy is hosted, you can choose different variants fo
 In particular, under the *external-proxy* folder, you will find:
 * **service**-dockernet.yml, to use internal docker networking. To use this, you must set the environment variable "EXTERNAL_PROXY_NETWORK_NAME" with the name of the docker network. You can find the exact name using `docker network ls`
 * **service**.yml, to bind to an IP address. By default, it binds to localhost (127.0.0.1). If you wish to bind to another address, you can set the environment variable "BIND_IP_ADDRESS"
-* **service**-exposes.yml, which binds to all IP addresses.
+* **service**-exposed.yml, which binds to all IP addresses.
 
 In the last two options, this exposes the necessary ports for each selected service. Some examples are:
 - OpenCloud: 9200
